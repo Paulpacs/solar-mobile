@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T19:44:04.345Z",
-  "epoch_time": "1796586240",
+  "updated_at": "2026-12-06T19:45:04.261Z",
+  "epoch_time": "1796586300",
   "battery_voltage": "52.4",
   "pv_power": "0.0",
   "pv_voltage": "0.0",
@@ -18,7 +18,7 @@
   "irradiance": "0.0",
   "cloud_cover": "86",
   "battery_soc": "47.0",
-  "dht_temp": "27.8",
+  "dht_temp": "27.9",
   "dht_hum": "70.3",
   "today_pv_kwh": "",
   "today_inverter_kwh": "",
