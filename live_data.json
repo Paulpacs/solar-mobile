@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T07:49:06.416Z",
-  "epoch_time": "1796802540",
+  "updated_at": "2026-12-09T07:50:07.030Z",
+  "epoch_time": "1796802600",
   "battery_voltage": "52.5",
   "pv_power": "270.0",
-  "pv_voltage": "113.1",
+  "pv_voltage": "111.6",
   "inverter_power": "294.0",
   "floor_grid": "0.0",
   "total_grid": "2.7",
